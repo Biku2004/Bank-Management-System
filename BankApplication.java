@@ -19,6 +19,8 @@ public class BankApplication {
         String accountType = sc.nextLine();
         System.out.println("Enter Opening Balance:(double)");
         double openingBalance = sc.nextDouble();
+        System.out.println("Enter minimum balance: ");
+        double minimumBalance = sc.nextDouble();
 
         Bank bank = new Bank(bankName, userId, userName, accountNumber, accountType, openingBalance);
 
@@ -27,8 +29,7 @@ public class BankApplication {
         bank.displayAccountDetails();
         bank.createAccountSummary();
 
-        System.out.println("Enter minimum balance: ");
-        double minimumBalance = sc.nextDouble();
+
         boolean result = bank.hasMinimumBalance(minimumBalance);
         if(result){
             System.out.println("Minimum balance is maintained");
