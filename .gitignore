@@ -1,0 +1,20 @@
+# Compiled Java class files
+*.class
+
+# Java build outputs
+/bin/
+/build/
+/target/
+/out/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Crash logs
+hs_err_pid*
